@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#871b35">
+  <meta name="description" content="Pilih paket dan jadwal di Sela Self Photo Studio.">
+  <title>Sela. — Self Photo Studio</title>
+  <link rel="icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css?direct">
+  <script src="./model.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="phone-preview">
+    <div id="splash" class="splash" aria-label="Memuat Sela" role="status">
+      <div class="splash-loading"><span class="splash-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Menyiapkan studio…</span></div>
+      <div class="splash-logo" hidden></div>
+    </div>
+    <div class="app-shell">
+      <header class="app-header">
+        <a class="brand" href="#home" aria-label="Sela Self Photo Studio, beranda"><img src="./assets/logo.webp" width="40" height="40" alt=""><span class="brand-type">sela.<small>Self Photo Studio</small></span></a>
+        <nav aria-label="Menu utama"><a href="#status">Cek booking</a><a href="#admin">Admin demo</a></nav>
+      </header>
+      <main id="app" tabindex="-1"></main>
+    </div>
+  </div>
+</body>
+</html>
