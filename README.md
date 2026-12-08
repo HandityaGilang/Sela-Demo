@@ -12,6 +12,10 @@ npm.cmd run dev
 
 Buka [Sela di localhost](http://127.0.0.1:4177/). Pada layar lebar, demo tampil di dalam bingkai HP. Kalau port 4177 terpakai, jalankan `npm.cmd run dev -- 4178`.
 
+## Deploy ke Vercel
+
+Pilih akar repo Sela sebagai Root Directory. Konfigurasi di `vercel.json` menjalankan `npm run build` dan menerbitkan isi `dist/` sebagai situs statis. Server di `scripts/serve.mjs` dipakai untuk preview lokal.
+
 ## Tampilkan di portofolio
 
 Folder ini adalah situs statis. Sajikan `index.html` dari akar situs dan pertahankan folder `assets/` di sampingnya. Jalankan lewat HTTPS untuk menguji pemasangan PWA di luar localhost.

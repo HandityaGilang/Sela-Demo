@@ -8,7 +8,7 @@ const port = Number(process.argv[2] ?? 4177);
 if (!Number.isInteger(port) || port < 1 || port > 65535) {
   throw new Error('Masukkan port 1–65535, misalnya npm run dev -- 4178.');
 }
-const root = fileURLToPath(new URL('.', import.meta.url));
+const root = fileURLToPath(new URL('../', import.meta.url));
 const appFiles = new Map([
   ['/index.html', 'text/html; charset=utf-8'],
   ['/styles.css', 'text/css; charset=utf-8'],
